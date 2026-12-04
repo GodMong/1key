@@ -1,31 +1,33 @@
-# 企业 AI 模型试点评估清单
+# Enterprise AI model pilot evaluation checklist
 
-> 一份用于开启讨论的工作清单，而非 1Key 的产品功能、报价或交付承诺。请只使用脱敏样本，不要在公开仓库提交凭据、客户数据或保密资料。
+**English** · [简体中文](pilot-checklist.zh-CN.md)
 
-## 1. 明确范围
+> A starting point for discussion, not a list of 1Key product features, prices, or delivery commitments. Use sanitized examples only; never put credentials, customer data, or confidential information in a public repository.
 
-- **业务任务**：要解决什么问题？有哪些可接受和不可接受的结果？
-- **请求画像**：预估日/月请求量、输入与输出长度、峰值流量和目标区域。
-- **能力需求**：语言、模态、上下文长度、结构化输出、工具调用等是否必需？
-- **约束条件**：预算、延迟、数据处理与留存、安全审查及供应商准入要求。
-- **基准样本**：选择具有代表性的脱敏请求，并覆盖简单、困难和边界情况。
+## 1. Scope
 
-## 2. 对比验证
+- **Workload:** What task are you solving? What outcomes are acceptable or unacceptable?
+- **Request profile:** Estimate daily/monthly volume, input and output lengths, peak traffic, and target regions.
+- **Capabilities:** Which languages, modalities, context lengths, structured outputs, or tool calls are required?
+- **Constraints:** Set budget and latency targets, data handling and retention requirements, security review, and supplier onboarding needs.
+- **Baseline samples:** Select representative, sanitized requests that include routine, difficult, and edge cases.
 
-| 维度 | 建议记录 |
+## 2. Compare
+
+| Dimension | What to record |
 | --- | --- |
-| 质量 | 任务成功率、人工评分、关键错误类型与升级/复核准确率 |
-| 性能 | P50/P95 延迟、吞吐量、超时和错误率 |
-| 成本 | 输入/输出 Token、重试、额外调用和人工复核，按成功任务计算有效成本 |
-| 运营 | 可观测性、异常处置、回退方案与责任边界 |
-| 合规 | 数据流向、保留期限、权限控制及采购审批要求 |
+| Quality | Task success, human ratings, critical errors, and escalation/review accuracy |
+| Performance | P50/P95 latency, throughput, timeouts, and error rate |
+| Cost | Input/output tokens, retries, extra calls, and human review; effective cost per successful task |
+| Operations | Observability, incident handling, fallback plans, and responsibilities |
+| Compliance | Data flows, retention, access controls, and procurement approvals |
 
-用同一批样本和预先约定的验收标准比较候选方案；不要只看模型标价或单次演示效果。模型覆盖、技术集成和可用性需要在评估时逐项确认。
+Compare candidates using the same samples and acceptance criteria agreed in advance. Do not rely on headline token prices or a single demo. Model coverage, integration, and availability must be confirmed during evaluation.
 
-## 3. 决策与下一步
+## 3. Decide
 
-1. 汇总质量、延迟与单位成本，记录失败样本及其处理方式。
-2. 确认供应方职责、数据要求、商业条款和上线/退出条件。
-3. 决定是否开展进一步试点，并定义可逆的发布和回退路径。
+1. Summarize quality, latency, and unit cost; document failure cases and how they are handled.
+2. Confirm supplier responsibilities, data requirements, commercial terms, and rollout/exit criteria.
+3. Decide whether to proceed with a further pilot, with a reversible release and fallback path.
 
-准备好业务任务、预估用量、目标区域及约束后，可通过 [1Key 官网联系团队](https://1key.site/#contact)。英文介绍和更多示例请见 [官网](https://1key.site/) 或 [仓库首页](../README.md)。
+Bring your workload, estimated volume, target regions, and constraints to a conversation with [the 1Key team](https://1key.site/#contact). See the [website](https://1key.site/) and the [repository home page](../README.md) for more context.
