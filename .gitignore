@@ -1,0 +1,4 @@
+# Local GitHub SSH credentials — never commit private keys
+.github_push_ed25519
+.github_push_ed25519.pub
+.github_known_hosts
